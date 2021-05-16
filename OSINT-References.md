@@ -1,4 +1,4 @@
-# # OSINT Links
+Hey everyone!  I'm trying to create an exhaustive list of good OSINT resources so if you have any to add, please let me know!
 
 Platform|Description|URL|Access Type
 --------|-----------|---|-----------
